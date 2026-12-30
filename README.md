@@ -15,7 +15,7 @@ Based in **Barcelona, Spain** · Building scalable web applications, API integra
     <img src="https://img.shields.io/badge/Email-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://rodrigo-fernandez-portafolio.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/A_Small_Job-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="A Small Job" />
+    <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
